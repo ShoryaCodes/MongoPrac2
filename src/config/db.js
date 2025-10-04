@@ -2,7 +2,7 @@ const mongoose = require("mongoose");
 
 const connectDb = async () => {
     try {
-        await mongoose.connect("mongodb+srv://ranvijaycodess:ranvijay123@learnmongo.5xxlvec.mongodb.net/?retryWrites=true&w=majority&appName=learnMongo", {
+        await mongoose.connect("mongodb//:localhost:12027/students", {
             useNewUrlParser: true,
             useUnifiedTopology: true,
         });
